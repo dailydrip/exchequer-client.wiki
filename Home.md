@@ -1,6 +1,19 @@
 Welcome to the exchequer-client wiki!
 
-API
+# API
+
+## Resources
+
+### Offers
+
+#### All
+
+It returns all the offers.
+
+`ExchequerClient::OfferClient.new(api_key: @api_token).all`
+
+
+## Iframes
 
 ### Checkouts
 
